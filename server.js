@@ -353,4 +353,4 @@ server.listen(PORT, '0.0.0.0', () => {
   console.log(`💾 DB Save Interval: ${DB_SAVE_INTERVAL/1000} seconds`);
   console.log(`☀️  UV Alert Threshold: >${UV_HIGH_THRESHOLD} = High`);
   console.log('========================================\n');
-});
+}); 
